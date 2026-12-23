@@ -33,3 +33,5 @@ packagecache
 
 *.pyc
 /*venv*
+
+.pybuild/
